@@ -1,0 +1,6 @@
+grandalf
+typer
+colorama
+dotenv
+datasets
+seaborn
